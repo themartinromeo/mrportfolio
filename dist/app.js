@@ -146,7 +146,7 @@ function ghost(title,meta,video,stl,info,link){
   stageHTML=video;wireStage();
   gw.showModal();gw.scrollTop=0;
 }
-const vimeoBg=(id,h)=>`<iframe src="https://player.vimeo.com/video/${id}?${h?'h='+h+'&':''}autoplay=1&loop=1&muted=1&title=0&byline=0&portrait=0&controls=0&dnt=1" allow="autoplay; fullscreen; picture-in-picture" title="video"></iframe><button class="sound" id="snd" type="button">${T.snd[0]}</button>`;
+const vimeoBg=(id,h)=>`<iframe src="https://player.vimeo.com/video/${id}?${h?'h='+h+'&':''}transparent=0&color=000000&autoplay=1&loop=1&muted=1&title=0&byline=0&portrait=0&controls=0&dnt=1" allow="autoplay; fullscreen; picture-in-picture" title="video"></iframe><button class="sound" id="snd" type="button">${T.snd[0]}</button>`;
 function openProject(p){
   const ids=p.n?pick(p.n,p.s):[],v=VID[p.id];
   let video;
